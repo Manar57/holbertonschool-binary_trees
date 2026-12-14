@@ -17,3 +17,4 @@ C implementations of binary trees, BSTs, AVL trees and max binary heaps.
 | `5-binary_tree_is_root.c` | Checks if a node is a root |
 | `6-binary_tree_preorder.c` | Traverses a binary tree using pre-order traversal |
 | `7-binary_tree_inorder.c` | Traverses a binary tree using in-order traversal |
+| `8-binary_tree_postorder.c` | Traverses a binary tree using post-order traversal |
