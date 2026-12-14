@@ -1,0 +1,12 @@
+# Binary Trees
+
+C implementations of binary trees, BSTs, AVL trees and max binary heaps.
+
+## Compilation
+`gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o binary_trees`
+
+## Files
+| File | Description |
+| --- | --- |
+| `binary_trees.h` | Data structures and prototypes |
+| `0-binary_tree_node.c` | Creates a binary tree node |
