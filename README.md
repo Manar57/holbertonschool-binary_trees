@@ -20,3 +20,4 @@ C implementations of binary trees, BSTs, AVL trees and max binary heaps.
 | `8-binary_tree_postorder.c` | Traverses a binary tree using post-order traversal |
 | `9-binary_tree_height.c` | Measures the height of a binary tree |
 | `10-binary_tree_depth.c` | Measures the depth of a node in a binary tree |
+| `11-binary_tree_size.c` | Measures the size of a binary tree |
