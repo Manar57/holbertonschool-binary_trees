@@ -25,3 +25,4 @@ C implementations of binary trees, BSTs, AVL trees and max binary heaps.
 | `13-binary_tree_nodes.c` | Counts nodes with at least one child |
 | `14-binary_tree_balance.c` | Measures the balance factor of a binary tree |
 | `15-binary_tree_is_full.c` | Checks if a binary tree is full |
+| `16-binary_tree_is_perfect.c` | Checks if a binary tree is perfect |
